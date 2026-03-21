@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vatsalya Clinic | Paediatric & ENT Specialists – Ajwa Road, Vadodara</title>
+  <meta name="description" content="Vatsalya Clinic – Expert Paediatric care by Dr. Pragnyesh Vyas and ENT care by Dr. Margi Vyas. Rated 4.9 ⭐. Ajwa Road, Vadodara. Book appointment: 98984 09388." />
+  <meta name="keywords" content="vatsalya clinic vadodara, Dr Pragnyesh Vyas, Dr Margi Vyas, paediatrician vadodara, ENT surgeon vadodara, child specialist vadodara, best clinic ajwa road vadodara, book appointment vadodara" />
+  <!-- Open Graph for WhatsApp / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vatsalya Clinic | Paediatric & ENT Specialists – Vadodara" />
+  <meta property="og:description" content="Expert Paediatric care (Dr. Pragnyesh Vyas) & ENT care (Dr. Margi Vyas). Rated 4.9 ⭐. Ajwa Road, Vadodara. Book now: 98984 09388." />
+  <meta property="og:url" content="https://vatsalyaclinic.in" />
+  <meta property="og:image" content="https://vatsalyaclinic.in/og-image.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Vatsalya Clinic – Vadodara" />
+  <meta name="twitter:description" content="Expert Paediatric & ENT care. Rated 4.9 ⭐. Ajwa Road, Vadodara. Call: 98984 09388." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal: #0d9488;
+      --teal-dark: #0f766e;
+      --teal-deeper: #134e4a;
+      --teal-light: #ccfbf1;
+      --rose: #e11d48;
+      --white: #ffffff;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-600: #4b5563;
+      --gray-800: #1f2937;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --shadow-hover: 0 8px 40px rgba(0,0,0,0.14);
+      --radius: 16px;
+      --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--gray-800); background: var(--white); overflow-x: hidden; }
+
+    /* ── NAV ── */
+    #navbar {
+      position: fixed; top: 0; width: 100%; z-index: 1000;
+      background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(13,148,136,0.15);
+      transition: var(--transition);
+    }
+    #navbar.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.1); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; height: 68px; }
+    .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .nav-logo-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      display: flex; align-items: center; justify-content: center; font-size: 22px;
+    }
+    .nav-logo-text .brand { font-family: 'Poppins', sans-serif; font-size: 16px; font-weight: 700; color: var(--teal-deeper); }
+    .nav-logo-text .sub { font-size: 11px; color: var(--gray-600); }
+    .nav-links { display: flex; gap: 30px; list-style: none; }
+    .nav-links a { text-decoration: none; font-size: 14px; font-weight: 500; color: var(--gray-600); transition: var(--transition); position: relative; }
+    .nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--teal); border-radius: 2px; transition: var(--transition); }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-appt {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white !important; padding: 10px 22px; border-radius: 10px;
+      font-weight: 600 !important; box-shadow: 0 4px 15px rgba(13,148,136,0.3);
+    }
+    .nav-appt::after { display: none !important; }
+    .nav-appt:hover { transform: translateY(-1px) !important; box-shadow: 0 6px 20px rgba(13,148,136,0.4) !important; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2.5px; background: var(--gray-800); border-radius: 2px; transition: var(--transition); }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+    .mobile-nav { display: none; position: fixed; top: 68px; left: 0; right: 0; background: white; z-index: 999; padding: 16px 24px 24px; border-bottom: 1px solid var(--gray-100); flex-direction: column; gap: 4px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { display: block; padding: 12px 16px; border-radius: 10px; font-size: 15px; font-weight: 500; color: var(--gray-800); text-decoration: none; transition: var(--transition); }
+    .mobile-nav a:hover { background: var(--teal-light); color: var(--teal); }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #134e4a 0%, #0f766e 40%, #0d9488 80%, #14b8a6 100%);
+      position: relative; overflow: hidden;
+      display: flex; align-items: center;
+    }
+    #hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M0 0h40v40H0V0zm40 40h40v40H40V40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.18; animation: float 8s ease-in-out infinite; }
+    .hero-blob-1 { width: 500px; height: 500px; background: #5eead4; top: -120px; right: -80px; }
+    .hero-blob-2 { width: 400px; height: 400px; background: #e11d48; bottom: -100px; left: 5%; animation-delay: -4s; }
+    @keyframes float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-28px) rotate(4deg); } }
+
+    .hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 100px 24px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); padding: 8px 18px; border-radius: 100px; color: #99f6e4; font-size: 13px; font-weight: 500; margin-bottom: 20px; }
+    .hero-badge .dot { width: 8px; height: 8px; background: #2dd4bf; border-radius: 50%; animation: blink 2s infinite; }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+    .hero-title { font-family: 'Poppins', sans-serif; font-size: clamp(30px, 4vw, 50px); font-weight: 800; color: white; line-height: 1.15; margin-bottom: 20px; }
+    .hero-title .accent { color: #99f6e4; }
+    .hero-title .rose { color: #fda4af; }
+
+    .hero-desc { font-size: 17px; color: rgba(255,255,255,0.8); line-height: 1.7; margin-bottom: 32px; }
+
+    .hero-trust { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 36px; }
+    .trust-item { display: flex; align-items: center; gap: 8px; }
+    .trust-icon { width: 32px; height: 32px; background: rgba(255,255,255,0.12); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+    .trust-label { font-size: 13px; color: rgba(255,255,255,0.85); font-weight: 500; }
+
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: white; color: var(--teal-dark) !important; padding: 14px 28px; border-radius: 12px; font-size: 15px; font-weight: 700; text-decoration: none; border: none; cursor: pointer; transition: var(--transition); box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.25); }
+    .btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.12); color: white; padding: 14px 28px; border-radius: 12px; font-size: 15px; font-weight: 600; text-decoration: none; border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(8px); transition: var(--transition); cursor: pointer; }
+    .btn-secondary:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+
+    /* Doctor card */
+    .doctor-card { background: rgba(255,255,255,0.08); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.15); border-radius: 24px; padding: 36px; animation: slideIn 0.8s ease; }
+    @keyframes slideIn { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+    .doctor-avatar { width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #99f6e4, #5eead4); display: flex; align-items: center; justify-content: center; font-size: 40px; margin: 0 auto 16px; border: 3px solid rgba(255,255,255,0.3); }
+    .doctor-name { font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 700; color: white; text-align: center; }
+    .doctor-title { font-size: 14px; color: #99f6e4; text-align: center; margin-bottom: 24px; }
+    .doctor-stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .doc-stat { background: rgba(255,255,255,0.06); border-radius: 12px; padding: 16px; text-align: center; border: 1px solid rgba(255,255,255,0.08); }
+    .doc-stat-val { font-family: 'Poppins', sans-serif; font-size: 24px; font-weight: 800; color: #2dd4bf; }
+    .doc-stat-label { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 3px; }
+    .appt-note { margin-top: 20px; background: rgba(255,255,255,0.06); border-radius: 12px; padding: 14px 16px; display: flex; align-items: center; gap: 10px; }
+    .appt-note span { font-size: 13px; color: rgba(255,255,255,0.8); }
+
+    /* ── SECTIONS ── */
+    section { padding: 90px 24px; }
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+    .section-label { display: inline-block; background: var(--teal-light); color: var(--teal); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 6px 16px; border-radius: 100px; margin-bottom: 14px; }
+    .section-title { font-family: 'Poppins', sans-serif; font-size: clamp(26px, 3.5vw, 40px); font-weight: 800; color: var(--gray-800); line-height: 1.25; margin-bottom: 16px; }
+    .section-desc { font-size: 16px; color: var(--gray-600); line-height: 1.7; max-width: 600px; }
+
+    /* ── SERVICES ── */
+    #services { background: var(--gray-50); }
+    .services-header { text-align: center; margin-bottom: 52px; }
+    .services-header .section-desc { margin: 0 auto; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+    .service-card {
+      background: white; border-radius: 20px; padding: 30px 26px;
+      border: 2px solid transparent; transition: var(--transition);
+      cursor: pointer; box-shadow: var(--shadow);
+    }
+    .service-card:hover { border-color: var(--teal); transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+    .service-icon { font-size: 42px; margin-bottom: 16px; }
+    .service-name { font-family: 'Poppins', sans-serif; font-size: 17px; font-weight: 700; color: var(--gray-800); margin-bottom: 8px; }
+    .service-desc { font-size: 14px; color: var(--gray-600); line-height: 1.6; margin-bottom: 14px; }
+    .service-tag { display: inline-block; background: var(--teal-light); color: var(--teal); font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 100px; }
+
+    /* ── ABOUT DOCTOR ── */
+    #about { background: white; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center; }
+    .doc-profile-card {
+      background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+      border-radius: 28px; padding: 40px; text-align: center;
+      border: 2px solid rgba(13,148,136,0.1);
+      position: relative; overflow: hidden;
+    }
+    .doc-profile-card::before { content: ''; position: absolute; top: -60px; right: -60px; width: 160px; height: 160px; background: var(--teal); opacity: 0.05; border-radius: 50%; }
+    .doc-big-avatar { width: 120px; height: 120px; border-radius: 50%; background: linear-gradient(135deg, var(--teal), var(--teal-dark)); display: flex; align-items: center; justify-content: center; font-size: 60px; margin: 0 auto 20px; box-shadow: 0 12px 30px rgba(13,148,136,0.3); }
+    .doc-profile-name { font-family: 'Poppins', sans-serif; font-size: 24px; font-weight: 800; color: var(--gray-800); margin-bottom: 6px; }
+    .doc-profile-qual { font-size: 14px; color: var(--teal); font-weight: 600; margin-bottom: 20px; }
+    .doc-profile-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .dp-stat { background: white; border-radius: 14px; padding: 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    .dp-stat-val { font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 800; color: var(--teal); }
+    .dp-stat-lbl { font-size: 11px; color: var(--gray-600); margin-top: 3px; }
+    .contact-chips { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+    .chip { display: flex; align-items: center; gap: 10px; background: white; border-radius: 12px; padding: 12px 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); font-size: 14px; font-weight: 500; color: var(--gray-800); text-decoration: none; transition: var(--transition); }
+    .chip:hover { background: var(--teal-light); color: var(--teal); }
+
+    .about-text .highlight-box { background: linear-gradient(135deg, #f0fdfa, #ccfbf1); border-left: 4px solid var(--teal); border-radius: 0 16px 16px 0; padding: 20px 24px; margin: 24px 0; }
+    .about-text .highlight-box p { font-size: 15px; color: var(--teal-deeper); font-style: italic; line-height: 1.7; }
+    .about-features { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+    .ab-feature { display: flex; align-items: flex-start; gap: 14px; }
+    .ab-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--teal-light); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .ab-feature h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .ab-feature p { font-size: 13px; color: var(--gray-600); line-height: 1.5; }
+
+    /* ── WHY US ── */
+    #why { background: linear-gradient(135deg, #f0fdfa, #e0f2fe); }
+    .why-header { text-align: center; margin-bottom: 52px; }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .why-card { background: white; border-radius: 20px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition); position: relative; overflow: hidden; }
+    .why-card::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: var(--teal); border-radius: 4px 0 0 4px; }
+    .why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+    .why-icon { font-size: 36px; margin-bottom: 14px; }
+    .why-card h3 { font-family: 'Poppins', sans-serif; font-size: 17px; font-weight: 700; margin-bottom: 10px; }
+    .why-card p { font-size: 14px; color: var(--gray-600); line-height: 1.65; }
+
+    /* ── APPOINTMENT ── */
+    #appointment { background: white; }
+    .appt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .appt-form-wrap { background: var(--gray-50); border-radius: 24px; padding: 40px; }
+    .appt-form-wrap h3 { font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 700; margin-bottom: 24px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--gray-600); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 13px 16px; border-radius: 12px;
+      border: 2px solid var(--gray-100); font-size: 15px; font-family: 'Inter', sans-serif;
+      background: white; color: var(--gray-800); transition: var(--transition); outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 4px rgba(13,148,136,0.1); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .submit-btn {
+      width: 100%; padding: 15px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white; font-size: 16px; font-weight: 700; border: none;
+      cursor: pointer; transition: var(--transition);
+      box-shadow: 0 4px 20px rgba(13,148,136,0.3);
+    }
+    .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(13,148,136,0.4); }
+
+    .appt-info { display: flex; flex-direction: column; gap: 20px; }
+    .timing-card { background: var(--gray-50); border-radius: 20px; padding: 28px; }
+    .timing-card h3 { font-family: 'Poppins', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 18px; color: var(--gray-800); }
+    .timing-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--gray-100); font-size: 14px; }
+    .timing-row:last-child { border-bottom: none; }
+    .timing-row .day { font-weight: 600; color: var(--gray-800); }
+    .timing-row .time { color: var(--teal); font-weight: 600; }
+    .closed { color: #ef4444 !important; }
+
+    .info-card { display: flex; align-items: flex-start; gap: 14px; background: var(--gray-50); border-radius: 16px; padding: 18px; transition: var(--transition); }
+    .info-card:hover { background: var(--teal-light); }
+    .info-icon { font-size: 26px; flex-shrink: 0; }
+    .info-card h4 { font-size: 12px; font-weight: 700; color: var(--teal); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+    .info-card p, .info-card a { font-size: 14px; color: var(--gray-800); text-decoration: none; }
+    .info-card a:hover { color: var(--teal); }
+
+    /* ── MAP ── */
+    #map { background: var(--gray-50); }
+    .map-header { text-align: center; margin-bottom: 40px; }
+    .map-wrap { border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-hover); height: 460px; }
+    .map-wrap iframe { width: 100%; height: 100%; border: none; }
+
+    /* ── CTA ── */
+    #cta {
+      background: linear-gradient(135deg, var(--teal-deeper), var(--teal));
+      padding: 80px 24px; text-align: center; position: relative; overflow: hidden;
+    }
+    #cta::before { content: ''; position: absolute; width: 400px; height: 400px; border-radius: 50%; background: rgba(255,255,255,0.04); top: -200px; right: 100px; }
+    #cta h2 { font-family: 'Poppins', sans-serif; font-size: clamp(26px,3.5vw,42px); font-weight: 800; color: white; margin-bottom: 16px; }
+    #cta p { font-size: 17px; color: rgba(255,255,255,0.8); margin-bottom: 36px; }
+    .cta-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials { background: white; }
+    .test-header { text-align: center; margin-bottom: 48px; }
+    .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+    .test-card { background: var(--gray-50); border-radius: 20px; padding: 28px; position: relative; transition: var(--transition); }
+    .test-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+    .test-quote { font-size: 36px; color: var(--teal); line-height: 1; margin-bottom: 12px; }
+    .test-text { font-size: 14px; color: var(--gray-600); line-height: 1.7; margin-bottom: 18px; font-style: italic; }
+    .test-author { display: flex; align-items: center; gap: 12px; }
+    .test-avatar { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--teal), #5eead4); display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .test-name { font-weight: 700; font-size: 14px; }
+    .test-role { font-size: 12px; color: var(--gray-600); }
+    .test-stars { color: #f59e0b; font-size: 13px; margin-bottom: 4px; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--gray-800); color: rgba(255,255,255,0.7); padding: 44px 24px 28px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 32px; }
+    .footer-logo { font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; color: #2dd4bf; margin-bottom: 10px; }
+    .footer-desc { font-size: 13px; line-height: 1.6; max-width: 280px; }
+    footer h4 { font-size: 13px; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+    footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    footer ul li a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 13px; transition: var(--transition); }
+    footer ul li a:hover { color: #2dd4bf; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap; font-size: 12px; }
+    .footer-bottom p { font-size: 12px; }
+
+    /* ── SCROLL ANIMATIONS ── */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      .nav-links, .nav-appt { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { grid-template-columns: 1fr; }
+      .doctor-card { display: none; }
+      .about-grid { grid-template-columns: 1fr; }
+      .appt-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      section { padding: 60px 16px; }
+      .hero-content { padding: 90px 16px 50px; }
+    }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float {
+      position: fixed; bottom: 28px; left: 24px; z-index: 9998;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: #25d366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+      text-decoration: none; transition: all 0.3s ease;
+      animation: wa-pulse 2.5s ease-in-out infinite;
+    }
+    .wa-float:hover { transform: scale(1.12); box-shadow: 0 10px 32px rgba(37,211,102,0.6); animation: none; }
+    @keyframes wa-pulse { 0%,100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-5px) scale(1.04); } }
+    .wa-float svg { width: 32px; height: 32px; }
+    .wa-tooltip {
+      position: fixed; bottom: 38px; left: 94px; z-index: 9997;
+      background: #1f2937; color: white; font-size: 13px; font-weight: 600;
+      padding: 8px 14px; border-radius: 8px; white-space: nowrap;
+      opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+    }
+    .wa-float:hover + .wa-tooltip { opacity: 1; }
+
+    /* Success toast */
+    .toast { position: fixed; bottom: 24px; right: 24px; z-index: 9999; background: var(--teal); color: white; padding: 16px 24px; border-radius: 14px; font-size: 14px; font-weight: 600; box-shadow: var(--shadow-hover); transform: translateY(80px); opacity: 0; transition: var(--transition); }
+    .toast.show { transform: translateY(0); opacity: 1; }
+  </style>
+  <!-- Schema.org Local Business / Medical Clinic -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Vatsalya Clinic","url":"https://vatsalyaclinic.in","telephone":"+91-9898409388","address":{"@type":"PostalAddress","streetAddress":"GF-20, Shreeji Ashray, Beside Sayajipura Water Tank, New Karelibaug Ajwa Road","addressLocality":"Vadodara","addressRegion":"Gujarat","postalCode":"390019","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":22.3253995,"longitude":73.2463323},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"18:00","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"10:00","closes":"12:00"}],"medicalSpecialty":["Pediatrics","Otolaryngology"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"16"},"hasMap":"https://www.google.com/maps/place/VATSALYA+CLINIC/"}</script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">🏥</div>
+      <div class="nav-logo-text">
+        <div class="brand">Vatsalya Clinic</div>
+        <div class="sub">Paediatric & ENT • Ajwa Road, Vadodara</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About Doctor</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#testimonials">Patients</a></li>
+      <li><a href="#map">Location</a></li>
+      <li><a href="#appointment" class="nav-appt">📅 Book Appointment</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#about" onclick="closeMenu()">About Doctor</a>
+  <a href="#why" onclick="closeMenu()">Why Us</a>
+  <a href="#testimonials" onclick="closeMenu()">Patients</a>
+  <a href="#map" onclick="closeMenu()">Location</a>
+  <a href="#appointment" onclick="closeMenu()">Book Appointment</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge"><span class="dot"></span> Rated 4.9 ⭐ (16 Reviews) • Ajwa Road, Vadodara</div>
+      <h1 class="hero-title">
+        Your Health, Our <span class="accent">Commitment</span><br>
+        <span class="rose">Vatsalya Clinic</span>
+      </h1>
+      <p class="hero-desc">
+        Expert Paediatric care by <strong style="color:#99f6e4">Dr. Pragnyesh Vyas</strong> and ENT care by <strong style="color:#fda4af">Dr. Margi Vyas</strong>. Trusted by hundreds of families in Vadodara for compassionate, quality healthcare at affordable costs.
+      </p>
+      <div class="hero-trust">
+        <div class="trust-item"><div class="trust-icon">👶</div><div class="trust-label">Paediatric Care</div></div>
+        <div class="trust-item"><div class="trust-icon">👂</div><div class="trust-label">ENT Surgery</div></div>
+        <div class="trust-item"><div class="trust-icon">⭐</div><div class="trust-label">4.9 Rated Clinic</div></div>
+        <div class="trust-item"><div class="trust-icon">📍</div><div class="trust-label">Ajwa Road, Vadodara</div></div>
+      </div>
+      <div class="hero-btns">
+        <a href="#appointment" class="btn-primary">📅 Book Appointment</a>
+        <a href="tel:+919898409388" class="btn-secondary">📞 Call: 098984 09388</a>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doctor-avatar">👨‍⚕️</div>
+      <div class="doctor-name">Dr. Pragnyesh Vyas</div>
+      <div class="doctor-title">Paediatrician</div>
+      <div class="doctor-stats-row">
+        <div class="doc-stat"><div class="doc-stat-val">2</div><div class="doc-stat-label">Specialist Doctors</div></div>
+        <div class="doc-stat"><div class="doc-stat-val">4.9⭐</div><div class="doc-stat-label">Patient Rating</div></div>
+        <div class="doc-stat"><div class="doc-stat-val">Kids+</div><div class="doc-stat-label">All Ages Treated</div></div>
+        <div class="doc-stat"><div class="doc-stat-val">Daily</div><div class="doc-stat-label">Consultations</div></div>
+      </div>
+      <div class="appt-note">
+        <span>🕐</span>
+        <span>Mor: 10–12 PM &nbsp;|&nbsp; Eve: 6–8:30 PM (Mon–Sat)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header reveal">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Our Medical Services</h2>
+      <p class="section-desc">Comprehensive healthcare services for individuals and families across all age groups.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <div class="service-name">Paediatric Consultation</div>
+        <div class="service-desc">Expert child healthcare by Dr. Bhavin Soni – from newborn care to adolescent medicine.</div>
+        <span class="service-tag">Child Specialist</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👂</div>
+        <div class="service-name">ENT Consultation</div>
+        <div class="service-desc">Ear, nose & throat care by Dr. Geeta Soni – infections, hearing, sinus, and more.</div>
+        <span class="service-tag">ENT Surgeon</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🦠</div>
+        <div class="service-name">Infection & Fever Management</div>
+        <div class="service-desc">Quick and accurate treatment for viral/bacterial infections, fever, flu, and allergies.</div>
+        <span class="service-tag">Walk-in Welcome</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💉</div>
+        <div class="service-name">Vaccinations</div>
+        <div class="service-desc">Complete vaccination schedule for children including immunization counseling for parents.</div>
+        <span class="service-tag">All Ages</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔔</div>
+        <div class="service-name">Hearing & Tinnitus</div>
+        <div class="service-desc">Diagnosis and treatment of hearing loss, tinnitus, and ear disorders by Dr. Geeta Soni.</div>
+        <span class="service-tag">ENT Expert</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👃</div>
+        <div class="service-name">Nasal & Sinus Treatment</div>
+        <div class="service-desc">Management of sinusitis, allergic rhinitis, nasal polyps and related conditions.</div>
+        <span class="service-tag">Book Today</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT DOCTOR -->
+<section id="about">
+  <div class="section-inner about-grid reveal">
+    <div class="doc-profile-card">
+      <div class="doc-big-avatar">👨‍⚕️</div>
+      <div class="doc-profile-name">Dr. Pragnyesh Vyas</div>
+      <div class="doc-profile-qual">Paediatrician – Child Specialist</div>
+      <div class="doc-profile-stats">
+        <div class="dp-stat"><div class="dp-stat-val">Kids</div><div class="dp-stat-lbl">Specialist</div></div>
+        <div class="dp-stat"><div class="dp-stat-val">4.9 ⭐</div><div class="dp-stat-lbl">Patient Rating</div></div>
+      </div>
+      <hr style="border:1px solid #cce;margin:16px 0;">
+      <div style="text-align:left">
+        <div style="font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:8px">Also At This Clinic</div>
+        <div style="display:flex;align-items:center;gap:10px;background:white;border-radius:10px;padding:12px;">
+          <span style="font-size:24px">👩‍⚕️</span>
+          <div><div style="font-weight:700;font-size:14px">Dr. Margi Vyas</div><div style="font-size:12px;color:var(--gray-600)">ENT Surgeon</div></div>
+        </div>
+      </div>
+      <div class="contact-chips" style="margin-top:16px;">
+        <a href="tel:+919898409388" class="chip">📞 098984 09388</a>
+        <a href="https://www.google.com/maps/place/VATSALYA+CLINIC/@22.3253995,73.2463323,17z" target="_blank" class="chip">🗺️ View on Google Maps</a>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-label">About Our Doctors</div>
+      <h2 class="section-title">Meet Our <span style="color:var(--teal)">Expert Doctors</span></h2>
+      <p class="section-desc">Vatsalya Clinic is home to two highly experienced specialists dedicated to delivering the highest standard of care to every patient.</p>
+      <div class="highlight-box">
+        <p>"At Vatsalya Clinic, we combine specialist expertise with a warm, family-friendly environment. Your child's health and your family's wellbeing are always our top priority."</p>
+      </div>
+      <div class="about-features">
+        <div class="ab-feature"><div class="ab-icon">👶</div><div><h4>Dr. Pragnyesh Vyas – Paediatrician</h4><p>Expert in child health from newborns to adolescents. Vaccination schedules, growth monitoring, infections, and developmental concerns.</p></div></div>
+        <div class="ab-feature"><div class="ab-icon">👂</div><div><h4>Dr. Margi Vyas – ENT Surgeon</h4><p>Specialist in Ear, Nose & Throat conditions. Treats hearing loss, sinusitis, tonsils, nasal polyps, and ENT surgeries.</p></div></div>
+        <div class="ab-feature"><div class="ab-icon">📍</div><div><h4>Address</h4><p>GF-20, Shreeji Ashray, Beside Sayajipura Water Tank,<br>New Karelibaug Ajwa Road, Opp Nehru Chacha Nagar,<br>Vadodara, Gujarat – 390019</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="section-inner">
+    <div class="why-header reveal">
+      <div class="section-label">Why Choose Vatsalya</div>
+      <h2 class="section-title">Why Patients Trust Us</h2>
+      <p class="section-desc">We combine clinical expertise with a warm, caring approach that makes every visit comfortable.</p>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card"><div class="why-icon">💙</div><h3>Compassionate Care</h3><p>We believe healing begins with empathy. Our doctors listen carefully and explain everything in simple, clear language.</p></div>
+      <div class="why-card"><div class="why-icon">⚡</div><h3>Quick Appointments</h3><p>We value your time. Same-day consultations available most days. Walk-ins are welcome.</p></div>
+      <div class="why-card"><div class="why-icon">🎯</div><h3>Accurate Diagnosis</h3><p>Years of clinical experience enable precise diagnosis and effective treatment plans tailored to you.</p></div>
+      <div class="why-card"><div class="why-icon">📱</div><h3>Accessible & Reachable</h3><p>Reach us by phone for queries, appointment booking, or follow-up advice anytime during clinic hours.</p></div>
+      <div class="why-card"><div class="why-icon">💰</div><h3>Affordable Consultation</h3><p>Quality healthcare shouldn't be expensive. Our consultation fees are kept accessible for every family.</p></div>
+      <div class="why-card"><div class="why-icon">🌐</div><h3>Holistic Approach</h3><p>We address the root cause, not just symptoms — combining general medicine with lifestyle counseling.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="test-header reveal">
+      <div class="section-label">Patient Stories</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+    </div>
+    <div class="test-grid reveal">
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <div class="test-quote">"</div>
+        <p class="test-text">Dr. Pragnyesh Vyas is an excellent doctor. He listens patiently, explains clearly, and genuinely cares about patient well-being. My family has been visiting for over a year.</p>
+        <div class="test-author"><div class="test-avatar">👨</div><div><div class="test-name">Ramesh Patel</div><div class="test-role">Patient, Vadodara</div></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <div class="test-quote">"</div>
+        <p class="test-text">Dr. Margi Vyas is very professional and knowledgeable. She correctly identified my condition after other doctors missed it. I am grateful for her thorough approach. Highly recommend!</p>
+        <div class="test-author"><div class="test-avatar">👩</div><div><div class="test-name">Meena Shah</div><div class="test-role">Patient, Vadodara</div></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <div class="test-quote">"</div>
+        <p class="test-text">Our entire family visits Vatsalya Clinic. From kids to elderly parents, everyone receives the same warm and professional care. The clinic is clean and well-maintained.</p>
+        <div class="test-author"><div class="test-avatar">👴</div><div><div class="test-name">Suresh Desai</div><div class="test-role">Patient, Vadodara</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+  <div class="section-inner">
+    <div class="section-label reveal">Easy Booking</div>
+    <h2 class="section-title reveal">Book an Appointment</h2>
+    <div class="appt-grid" style="margin-top:36px;">
+      <div class="appt-form-wrap reveal">
+        <h3>📅 Schedule Your Visit</h3>
+        <form id="apptForm" onsubmit="submitForm(event)">
+          <!-- Formspree hidden fields — replace YOUR_FORM_ID in action below -->
+          <input type="hidden" name="_subject" value="New Appointment Request – Vatsalya Clinic" />
+          <input type="hidden" name="_replyto" id="replyPhone" value="" />
+          <div class="form-group">
+            <label for="patName">Full Name</label>
+            <input type="text" id="patName" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="patPhone">Phone Number</label>
+            <input type="tel" id="patPhone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+          <div class="form-group">
+            <label for="patDate">Preferred Date</label>
+            <input type="date" id="patDate" name="preferred_date" required />
+          </div>
+          <div class="form-group">
+            <label for="patService">Service Needed</label>
+            <select id="patService" name="service">
+              <option value="">Select a service</option>
+              <option>Paediatric Consultation (Dr. Pragnyesh Vyas)</option>
+              <option>ENT Consultation (Dr. Margi Vyas)</option>
+              <option>Vaccinations</option>
+              <option>Infection & Fever Management</option>
+              <option>Hearing & Tinnitus</option>
+              <option>Nasal & Sinus Treatment</option>
+              <option>General Checkup</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="patNote">Additional Notes</label>
+            <textarea id="patNote" name="notes" placeholder="Briefly describe your concern (optional)..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn" id="apptSubmitBtn">📅 Request Appointment via WhatsApp</button>
+          <p style="text-align:center;font-size:12px;color:var(--gray-600);margin-top:12px;">Opens WhatsApp · We confirm within minutes</p>
+        </form>
+      </div>
+      <div class="appt-info reveal">
+        <div class="timing-card">
+          <h3>🕐 Clinic Timings</h3>
+          <div class="timing-row"><span class="day">Monday</span><span class="time">10:00 AM – 12:00 PM | 6:00 PM – 8:30 PM</span></div>
+          <div class="timing-row"><span class="day">Tuesday</span><span class="time">10:00 AM – 12:00 PM | 6:00 PM – 8:30 PM</span></div>
+          <div class="timing-row"><span class="day">Wednesday</span><span class="time">10:00 AM – 12:00 PM | 6:00 PM – 8:30 PM</span></div>
+          <div class="timing-row"><span class="day">Thursday</span><span class="time">10:00 AM – 12:00 PM | 6:00 PM – 8:30 PM</span></div>
+          <div class="timing-row"><span class="day">Friday</span><span class="time">10:00 AM – 12:00 PM | 6:00 PM – 8:30 PM</span></div>
+          <div class="timing-row"><span class="day">Saturday</span><span class="time">10:00 AM – 12:00 PM | 6:00 PM – 8:30 PM</span></div>
+          <div class="timing-row"><span class="day">Sunday</span><span class="time">10:00 AM – 12:00 PM</span></div>
+        </div>
+        <div class="info-card"><div class="info-icon">📍</div><div><h4>Address</h4><p>GF-20, Shreeji Ashray, Beside Sayajipura Water Tank,<br>New Karelibaug Ajwa Rd, Opp Nehru Chacha Nagar,<br>Vadodara, Gujarat – 390019</p></div></div>
+        <div class="info-card"><div class="info-icon">📞</div><div><h4>Phone</h4><a href="tel:+919898409388">098984 09388</a></div></div>
+        <div class="info-card"><div class="info-icon">⏰</div><div><h4>Hours</h4><p>Morning: 10–12 PM daily<br>Evening: 6–8:30 PM (Mon–Sat)</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section id="map">
+  <div class="section-inner">
+    <div class="map-header reveal">
+      <div class="section-label">Location</div>
+      <h2 class="section-title">Find Us on the Map</h2>
+      <p class="section-desc" style="margin:0 auto;">B-2, Shiv Krupa Residency, Motnath Mahadev Mandir Road, Opposite Castle Villa, Vadodara – 390022</p>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.6!2d73.2463323!3d22.3253995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fcf96890c7e53%3A0x2175f9606ae3e449!2sVATSALYA%20CLINIC!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Vatsalya Clinic Location">
+      </iframe>
+    </div>
+    <div style="text-align:center;margin-top:20px;">
+      <a href="https://www.google.com/maps/place/VATSALYA+CLINIC/@22.3253995,73.2463323,17z" target="_blank" class="btn-primary" style="display:inline-flex;width:fit-content;">🗺️ Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <h2>Ready to Prioritize Your Health? 💙</h2>
+  <p>Book an appointment at Vatsalya Clinic today.<br>Paediatric & ENT Specialists | Rated 4.9 ⭐ | Call: <strong>098984 09388</strong></p>
+  <div class="cta-btns">
+    <a href="tel:+919898409388" class="btn-primary">📞 Call: 098984 09388</a>
+    <a href="#appointment" class="btn-secondary">📅 Book Appointment</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">🏥 Vatsalya Clinic</div>
+        <p class="footer-desc">Expert Paediatric (Dr. Bhavin Soni) & ENT (Dr. Geeta Soni) care in Vadodara. Rated 4.9 ⭐. GF-20, Shreeji Ashray, Ajwa Road, Vadodara – 390019.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Doctor</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#testimonials">Patient Stories</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919898409388">Dr. Pragnyesh: 98984 09388</a></li>
+          <li><a href="tel:+919898401389">Dr. Margi: 98984 01389</a></li>
+          <li><a href="#map">Ajwa Road, Vadodara – 390019</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Vatsalya Clinic, Vadodara. All rights reserved.</p>
+      <p>Designed to serve the Vadodara healthcare community 💙</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">✅ Appointment request sent! We'll call you shortly.</div>
+
+<script>
+  // NAVBAR SCROLL
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 20));
+
+  // HAMBURGER
+  function toggleMenu() {
+    document.getElementById('hamburger').classList.toggle('open');
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('hamburger').classList.remove('open');
+    document.getElementById('mobileNav').classList.remove('open');
+  }
+
+  // FORM SUBMIT — Formspree email + WhatsApp dual submission
+  async function submitForm(e) {
+    e.preventDefault();
+    const form = document.getElementById('apptForm');
+    const btn  = document.getElementById('apptSubmitBtn');
+    const name    = document.getElementById('patName').value.trim();
+    const phone   = document.getElementById('patPhone').value.trim();
+    const date    = document.getElementById('patDate').value;
+    const service = document.getElementById('patService').value || 'General Checkup';
+    const note    = document.getElementById('patNote').value.trim();
+
+    btn.textContent = 'Sending…'; btn.disabled = true;
+
+    // 1. Send email via Formspree (replace YOUR_FORM_ID after signing up at formspree.io)
+    try {
+      await fetch('https://formspree.io/f/YOUR_FORM_ID', {
+        method: 'POST', body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+    } catch(_) { /* WhatsApp below still works even if Formspree isn't set up */ }
+
+    // 2. Open WhatsApp with pre-filled appointment details
+    const msg = `Hello Vatsalya Clinic! 🏥%0A%0AI'd like to book an appointment.%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Date:* ${encodeURIComponent(date)}%0A*Service:* ${encodeURIComponent(service)}%0A*Note:* ${note ? encodeURIComponent(note) : 'None'}%0A%0APlease confirm. Thank you!`;
+    window.open('https://wa.me/919898401389?text=' + msg, '_blank');
+
+    // 3. Show success toast & reset
+    document.getElementById('toast').classList.add('show');
+    setTimeout(() => document.getElementById('toast').classList.remove('show'), 5000);
+    form.reset();
+    btn.textContent = '📅 Request Appointment via WhatsApp';
+    btn.disabled = false;
+  }
+
+  // SET MIN DATE
+  const dateInput = document.getElementById('patDate');
+  if (dateInput) {
+    const today = new Date();
+    today.setDate(today.getDate() + 1);
+    dateInput.min = today.toISOString().split('T')[0];
+  }
+
+  // SCROLL REVEAL
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 100);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ACTIVE NAV
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => { if (window.scrollY >= sec.offsetTop - 100) current = sec.id; });
+    navLinks.forEach(link => { link.style.color = link.getAttribute('href') === '#' + current ? 'var(--teal)' : ''; });
+  });
+</script>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919898401389?text=Hello%20Vatsalya%20Clinic!%20I%20would%20like%20to%20book%20an%20appointment." class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<div class="wa-tooltip">💬 Chat with us on WhatsApp</div>
+</body>
+</html>
