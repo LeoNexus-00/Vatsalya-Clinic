@@ -27,7 +27,7 @@ Vatsalya Clinic is a trusted local healthcare centre in Vadodara serving familie
 | Detail | Info |
 |--------|------|
 | **Doctors** | Dr. Pragnyesh Vyas (Paediatrician) & Dr. Margi Vyas (ENT Surgeon) |
-| **Phone** | [98984 09388](tel:+919898409388) (Dr. Pragnyesh) · [98984 01389](tel:+919898401389) (Dr. Margi) |
+| **Phone** | [+91 9898401389](tel:+919898401389) |
 | **Address** | GF-20, Shreeji Ashray, Beside Sayajipura Water Tank, New Karelibaug Ajwa Road, Vadodara – 390019 |
 | **Hours** | Mon–Sat: 10–12 PM & 6–8:30 PM · Sun: 10–12 PM |
 | **Rating** | ⭐ 4.9 (16 Reviews) |
